@@ -1,5 +1,3 @@
-# Terms of Service
-
 TERMS OF SERVICE AGREEMENT
 
 This Terms of Service Agreement (the "Agreement") is entered into between [Geek-x] ("Developer") and the user ("User") of the [Discord Music Bot] Discord bot codebase (the "Code").
